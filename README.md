@@ -2,11 +2,8 @@
 
 ## Assignment 1 – Set Exercises
 
-**University:** University of Plymouth  
-**Institution:** NSBM Green University  
-**Programme:** BSc (Hons) Computer Science  
 **Module:** PUSL3123 – AI and Machine Learning  
-**Academic Year:** 2026/2027  
+
 
 ## Project Overview
 
@@ -51,10 +48,4 @@ pixels across 10 image classes.
 - Exercise3_Regularisation.ipynb
 - Exercise4_Width_Depth.ipynb
 
-## Academic Purpose
 
-This repository contains group coursework developed
-for the PUSL3123 AI and Machine Learning module.
-
-All implementations are intended for academic and
-educational purposes.
